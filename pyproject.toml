@@ -1,0 +1,24 @@
+[project]
+name = "reddit-demand"
+version = "0.1.0"
+description = "Local read-only Reddit demand research CLI"
+requires-python = ">=3.11"
+dependencies = [
+  "praw>=7.8.1",
+]
+
+[project.scripts]
+reddit-demand = "reddit_demand.cli:main"
+
+[dependency-groups]
+dev = [
+  "pytest>=8.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
